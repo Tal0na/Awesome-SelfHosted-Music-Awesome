@@ -13,3 +13,4 @@
 - **[Funkwhale](/Servers/funkwhale.md)** – Federated server, allows sharing libraries across instances.
 - **[Ampache](/Servers/ampache.md)** – Web-based media server, compatible with various clients and apps.
 - **[Gonic](/Servers/gonic.md)** – Lightweight Subsonic-compatible server written in Go, fast and easy to deploy.
+- **[Nightingale](/Servers/nightingale.md)** – Karaoke server that analyzes your own music library, separating stems and timing lyrics, with pitch scoring and phone queue.
