@@ -31,6 +31,21 @@ A curated list of recommended Linux clients compatible with **self-hosted music*
 
 ---
 
+### Zenith Player
+
+- **API Support:** ✅ Navidrome / ✅ Jellyfin / ✅ OpenSubsonic
+- **License:** AGPL-3.0
+- **Open Source:** ✅ Yes
+- **Price:** 🆓 Free
+- **Status:** 🟢 Actively maintained
+- **Notes:**
+  - Several servers at once, next to local files and YouTube Music
+  - Synced lyrics, karaoke and a 15-band equalizer
+  - Scrobbles to Last.fm, ListenBrainz, Koito and Maloja
+  - [GitHub](https://github.com/tonieninja/zenith-player)
+
+---
+
 ### 🎧 Supersonic
 
 - **API Support:** ✅ Navidrome / ✅ Jellyfin / ✅ OpenSubsonic
